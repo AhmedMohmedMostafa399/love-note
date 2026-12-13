@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff6f4" />
+  <title>A tiny question for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main class="page">
+    <div class="topline"><span class="sparkle">✳</span> A VERY IMPORTANT QUESTION <span class="sparkle">✳</span></div>
+    <section class="card" aria-live="polite">
+      <div class="stamp" aria-hidden="true">♡</div>
+      <div class="eyebrow" id="eyebrow">ATTENTION, CUTIE</div>
+      <h1 id="title">Do you like me<br><em>as much as I like you?</em></h1>
+      <p id="subtitle">No pressure. Just a tiny question with a very cute delivery.</p>
+      <div class="illustration" id="illustration" aria-hidden="true">
+        <span class="float-heart h1">♥</span><span class="float-heart h2">♥</span>
+        <div class="envelope"><div class="letter">♡</div><div class="flap"></div></div>
+        <span class="tiny-star s1">✦</span><span class="tiny-star s2">✦</span>
+      </div>
+      <div class="button-zone" id="buttonZone">
+        <button class="yes" id="yesBtn">Yes, I do <span>♡</span></button>
+        <button class="no" id="noBtn">No</button>
+      </div>
+      <div class="hint" id="hint">Psst… try the other one <span>↗</span></div>
+      <div class="result hidden" id="result">
+        <div class="result-heart">♥</div>
+        <div class="result-title">You just made my day!</div>
+        <p>Okay, I’m smiling way too hard right now.<br />I’m really glad you said yes. 💌</p>
+        <button class="again" id="againBtn">Read it again ↻</button>
+      </div>
+      <div class="card-foot"><span>MADE WITH A LITTLE COURAGE</span><span>♡</span></div>
+    </section>
+    <footer>Whatever your answer, you’re pretty wonderful. <span>✿</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
